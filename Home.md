@@ -1,6 +1,10 @@
+# AntiPatch
+
+This wiki provides all information to the (submitted) manuscripted 'Determination of antigenicity-altering patches of sites on the major surface protein of human influenza A/H3N2 viruses'.  
+
 ## Method description
 
-The method is described in the manuscript 'Determination of antigenicity-altering patches of sites on the major surface protein of human influenza A/H3N2 viruses'. (The link will be added upon acceptance of the manuscript)
+The method is described in the manuscript. (The link will be added upon acceptance of the manuscript)
 
 ## Data used in publication
 
