@@ -1,6 +1,6 @@
 ## Method description
 
-The method is described in the manuscript 'Determination of antigenicity-altering patches of sites on the major surface protein of human influenza A/H3N2 viruses'.
+The method is described in the manuscript 'Determination of antigenicity-altering patches of sites on the major surface protein of human influenza A/H3N2 viruses'. (The link will be added upon acceptance of the manuscript)
 
 ## Data used in publication
 
